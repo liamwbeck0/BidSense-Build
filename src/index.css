@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle dark walnut & stone ambience for page surroundings only — never applied inside tables or inputs */
+.auction-walnut-canvas {
+  background-color: #1b1511;
+  background-image:
+    radial-gradient(ellipse at 18% 0%, rgba(166, 118, 44, 0.14) 0%, transparent 52%),
+    radial-gradient(ellipse at 85% 10%, rgba(102, 74, 46, 0.14) 0%, transparent 48%),
+    linear-gradient(180deg, #1b1511 0%, #221b16 42%, #191410 100%);
+}
+
+/* Warm archival parchment surface for auction details & summary blocks */
+.parchment-panel {
+  background-color: #f8f2e4;
+  background-image: linear-gradient(180deg, #fbf7ec 0%, #f4ebd8 100%);
+  color: #1f1914;
+  border-color: #d6c5a3;
+}
+
+/* Crisp light ivory ledger panel for inventory, comparables, and dense data */
+.ledger-panel {
+  background-color: #fffdfa;
+  color: #1e1915;
+  border-color: #ddd1ba;
+}
+
+/* Subtle brass hairline divider */
+.brass-rule {
+  border-color: #c5a363;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

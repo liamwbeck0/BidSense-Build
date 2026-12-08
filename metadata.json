@@ -1,0 +1,6 @@
+{
+  "name": "Bid13 Listing Importer",
+  "description": "Server-side Bid13 storage auction listing importer extracting unit details, terms, exclusions, and direct gallery photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
