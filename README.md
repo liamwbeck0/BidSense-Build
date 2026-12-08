@@ -4,7 +4,7 @@ BidSense is a storage auction analysis tool built for auction buyers. It streaml
 
 ## Live App
 
-[Open BidSense](https://unitscout-570445924473.us-east1.run.app)
+[Open BidSense](https://bidsense.ai.studio)
 
 ## Key Features
 
