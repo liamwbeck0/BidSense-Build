@@ -1,10 +1,10 @@
-# UnitScout
+# BidSense
 
-UnitScout is a storage auction analysis tool built for auction buyers. It streamlines the transition from reviewing unit photos to calculating maximum bid thresholds and planning cleanouts.
+BidSense is a storage auction analysis tool built for auction buyers. It streamlines the transition from reviewing unit photos to calculating maximum bid thresholds and planning cleanouts.
 
 ## Live App
 
-[Open UnitScout](https://unitscout-570445924473.us-east1.run.app)
+[Open BidSense](https://unitscout-570445924473.us-east1.run.app)
 
 ## Key Features
 
